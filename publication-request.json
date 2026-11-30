@@ -1,11 +1,12 @@
 {
   "package-id" : "ch.fhir.ig.ch-core",
-  "version" : "7.0.0-ballot",
-  "path" : "http://fhir.ch/ig/ch-core/7.0.0-ballot",
+  "version" : "7.0.0",
+  "path" : "http://fhir.ch/ig/ch-core/7.0.0",
+  "ci-build" : "https://build.fhir.org/ig/hl7ch/ch-core",
   "mode" : "milestone",
-  "status" : "ballot",
+  "status" : "trial-use",
   "sequence" : "STU 7",
-  "desc" : "HL7 Switzerland STU 7 Ballot",
+  "desc" : "HL7 Switzerland STU 7",
   "changes" : "changelog.html",
   "first": false
 }
