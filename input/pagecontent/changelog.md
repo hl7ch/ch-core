@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 7 (2026-12-15)
+### STU 7 (2026-12-17)
 
 #### Changed
 * [#443](https://github.com/hl7ch/ch-core/issues/443): Adopt eCH-0021 V8.1.0. Building on [#181](https://github.com/hl7ch/ch-core/issues/181), the sex of a parent (`Patient.contact:nameOfParent`) is now conveyed via `contact.gender` (eCH-0021 nameOfParent/sex, eCH-0044:sexType) while the relationship stays the gender-neutral `v3-RoleCode#PRN` — the sex is not encoded through the relationship code. Updated the eCH-0021 reference (index page) from V7.0 to V8.1.0 and the UPI EPR Test Krcmarevic example.
@@ -8,7 +8,8 @@ All significant changes to this FHIR implementation guide will be documented on 
 * [#448](https://github.com/hl7ch/ch-core/issues/448): Moved the indicationCode extension slice from ImmunizationRecommendation.extension to ImmunizationRecommendation.recommendation.extension (context of the extension)
 * [#449](https://github.com/hl7ch/ch-core/issues/449): CH Core Immunization - default Valueset
 * [#475](https://github.com/hl7ch/ch-core/pull/475): Cleanup of `sushi-config.yaml` (`releaseLabel`, trailing whitespace) and fix of IG Publisher 3.0.0 errors (unique titles for example instances, broken links)
-* Update dependency hl7.terminology.r4 from 7.1.0 to 7.4.0
+* Update dependency hl7.terminology.r4 from 7.1.0 to 7.5.0
+* Update dependency hl7.fhir.uv.extensions.r4 from 5.3.0 to 5.4.1
 * [#453](https://github.com/hl7ch/ch-core/issues/453): Unique binding keys and names: CH Core Immunization additional binding keys `swissmedic-immunoglobulin` and `swissmedic-immunsera` (previously both `swissmedic`), CH Core Immunization Recommendation binding names `ImmunizationRecommendationReason` (forecastReason) and `ImmunizationRecommendationStatus` (forecastStatus) (previously both `Disease`), and corrected binding description of forecastStatus
 * [#459](https://github.com/hl7ch/ch-core/issues/459): CH Core Claim: updated the mapping from Forum Datenaustausch generalInvoice 4.5 to [generalInvoice 5.0](https://www.forum-datenaustausch.ch/xml-standards/rechnung) (`billers`, `providers`, `partners`, `law`, `tiers_soldant`, `service`/`service_ex`) mapped `identifier` to the invoice object reference (`request_timestamp`, `request_date`, `request_id`) and added mappings for `status`, `related` (`request_subtype`), `insurance.preAuthRef` (`credit`), `billablePeriod`, `careTeam`, `item.careTeamSequence`, `item.unitPrice`, `item.factor`, `item.net`, `item.subSite` and `total`. Removed the slice `item.productOrService.coding:TARMED` (TARMED is replaced by TARDOC), tariff codes use the system `http://forum-datenaustausch.ch/tariff/[tariff_type]`
 * [#465](https://github.com/hl7ch/ch-core/issues/465): CH Core Claim: clarified that the mapping covers Forum Datenaustausch generalInvoice 5.0 only, and documented the relation to SHIP (eCH-0234/0235/0236/0237/0253), which transports the Forum Datenaustausch invoice and is not mapped
