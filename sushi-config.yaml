@@ -7,10 +7,10 @@ description: FHIR implementation guide CH Core
 status: active
 experimental: false
 date: 2026-12-17
-version: 7.0.0
+version: 7.0.1-ci-build
 fhirVersion: 4.0.1
 copyrightYear: 2020+
-releaseLabel: trial-use # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 publisher:
   name: HL7 Switzerland
   url: https://www.hl7.ch/
